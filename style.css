@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(6, 7, 7);
+    color: aliceblue;
+}
+h1{
+    text-align: center;
+}
+h2{
+    text-align: center;
+    color: red;
+}
+h3{
+    text-align: center;
+    padding: 20px;
+    color: red;
+}
+.bawah{
+    padding: 500px;
+}
+p{
+    font-size: 24px;
+    text-align: center;
+}
+@media (max-width: 394px) {
+body{
+    overflow-x: hidden;
+}
+
+.bawah{
+    padding: 10px;
+}
+    
+}
