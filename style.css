@@ -1,6 +1,7 @@
 body{
     background-color: rgb(6, 7, 7);
     color: aliceblue;
+    overvlow-x: hidden;
 }
 h1{
     text-align: center;
@@ -30,4 +31,5 @@ body{
     padding: 10px;
 }
     
+
 }
